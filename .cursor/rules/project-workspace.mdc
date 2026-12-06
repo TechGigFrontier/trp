@@ -1,0 +1,18 @@
+---
+description: Keep all TRP project working files inside this workspace only
+alwaysApply: true
+---
+
+# Project workspace only
+
+This project's canonical root is:
+
+`d:\xampp_win_x64_85120_VS17\htdocs\trp`
+
+## Rules
+
+- Create, edit, and save **all** project working files under this workspace only (code, docs, SQL, config, plans, notes, scaffolds).
+- Do **not** write project artifacts to `d:\projects\trp`, Desktop, Documents, Downloads, temp folders, or other Cursor project roots.
+- Cursor global plan files under `~/.cursor/plans/` must be mirrored into `docs/` in this repo when created or updated.
+- Prefer relative paths from the project root in docs and code.
+- Treat this XAMPP `htdocs\trp` folder as the single source of truth going forward.
